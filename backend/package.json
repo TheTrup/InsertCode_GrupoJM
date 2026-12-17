@@ -1,0 +1,15 @@
+{
+  "name": "insertcode-backend",
+  "version": "1.0.0",
+  "description": "Microservicios de InsertCode Móvil (auth, catálogo y pedidos)",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node start-all.js",
+    "start:auth": "node auth-service/index.js",
+    "start:catalogo": "node catalogo-service/index.js",
+    "start:pedidos": "node pedidos-service/index.js",
+    "test": "node --test test/backend.test.js"
+  },
+  "dependencies": { "express": "^4.21.2" }
+}
